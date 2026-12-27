@@ -5,7 +5,7 @@ This is a Pi-KVM GPIO implementation for ATX multiport support up to controlling
 The implementation is accomplished through adding the additional GPIO pins to the Pi-KVM Web GUI under `/etc/kvmd/override.yaml`.
 
 <p>
-<img src="https://raw.githubusercontent.com/shiecldk/pikvm-gpio-atx-multiport/main/images/kvm-atx-menu.png" alt="kvm-atx-menu" class="center"></p>
+<img src="images/kvm-atx-menu.png" alt="kvm-atx-menu" class="center"></p>
 
 ## Hardware Requirements
 
@@ -83,7 +83,7 @@ PC4 | GPIO #20 | GPIO #26 | GPIO #21
 ### Raspberry Pi 4 Pins
 
 <p>
-<img src="https://raw.githubusercontent.com/shiecldk/pikvm-gpio-atx-multiport/main/images/rpi4b-pins.png" alt="rpi4b-pins" class="center"></p>
+<img src="images/rpi4b-pins.png" alt="rpi4b-pins" class="center"></p>
 
 Source: [https://linuxhint.com/gpio-pinout-raspberry-pi/](https://linuxhint.com/gpio-pinout-raspberry-pi/)
 
